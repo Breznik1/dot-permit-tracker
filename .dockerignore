@@ -1,0 +1,11 @@
+logs/
+__pycache__/
+*.pyc
+template/
+*.xlsx
+Submittals/
+Processed/
+Drop new permits here/
+Already added to log/
+.git/
+*.md

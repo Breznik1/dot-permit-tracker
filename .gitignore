@@ -1,0 +1,24 @@
+# Secrets — NEVER commit these
+.env
+*.env
+secrets*.txt
+
+# Permit data / generated workbooks (don't publish business data)
+logs/
+template/
+*.xlsx
+Submittals/
+Processed/
+Drop new permits here/
+Already added to log/
+Backups/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+Thumbs.db
+.DS_Store
